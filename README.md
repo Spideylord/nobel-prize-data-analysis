@@ -169,7 +169,7 @@ jupyter notebook nobel_prize_analysis.ipynb
 ## Author
 
 **Amir Asgharpourgohari**
-[GitHub](https://github.com/spideylord) [LinkedIn](www.linkedin.com/in/amir-asgharpourgohari)
+[GitHub](https://github.com/spideylord) [LinkedIn](https://www.linkedin.com/in/amir-asgharpourgohari/)
 
 ---
 
